@@ -1,0 +1,18 @@
+[submodule "zevrigo"]
+	path = zevrigo
+	url = https://github.com/zevrigo/regtest.git
+[submodule "zevrigo-explorer-regtest"]
+	path = zevrigo-explorer-regtest
+	url = https://github.com/zevrigo/zevrigo-explorer-regtest.git
+[submodule "zevrigo-node-desktop-regtest"]
+	path = zevrigo-node-desktop-regtest
+	url = https://github.com/zevrigo/zevrigo-node-desktop-regtest.git
+[submodule "zevrigo-node-vps-remote-regtest"]
+	path = zevrigo-node-vps-remote-regtest
+	url = https://github.com/zevrigo/zevrigo-node-vps-remote-regtest.git
+[submodule "zevrigo-regtest"]
+	path = zevrigo-regtest
+	url = https://github.com/zevrigo/zevrigo-regtest.git
+[submodule "zevrigo-wallet-regtest"]
+	path = zevrigo-wallet-regtest
+	url = https://github.com/zevrigo/zevrigo-wallet-regtest.git
