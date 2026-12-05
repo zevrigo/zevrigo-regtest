@@ -1,0 +1,86 @@
+# Aplikasi Zevrigo Node — mode VPS (Android dan desktop untuk uji). Dipisahkan dari zevrigo-regtest/app 30 Nov 2026
+# (Q225, RENCANA_PISAH_APP_VPS.md, keputusan pencipta): mode VPS sekarang SATU-SATUNYA mode di repo ini, bukan lagi
+# fitur Cargo opsional "vps". Lihat zevrigo-node-desktop (repo sendiri) untuk mode node+penambang lokal.
+[package]
+name = "zevrigo-node-vps-remote"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99.0"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Zevrigo Node (mode VPS): kendali jarak jauh node dan penambang di VPS pengguna lewat SSH (Tauri 2)"
+
+[lib]
+name = "zevrigo_node_vps_remote_lib"
+path = "src/lib.rs"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "zevrigo-node-vps-remote"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build.workspace = true
+
+[dependencies]
+tauri.workspace = true
+tauri-plugin-opener.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+# SSH ke VPS pengguna (DEC-46, RENCANA_T17 bagian 13, Q199a): russh + kripto ring tanpa fitur bawaan (tanpa
+# aws-lc-rs, flate2, RSA).
+russh.workspace = true
+tokio.workspace = true
+getrandom.workspace = true
+sha2.workspace = true
+hex.workspace = true
+zeroize.workspace = true
+# Brankas kata sandi aplikasi (Q199b): vault MOD-09 (Argon2id + XChaCha20-Poly1305), sama dengan Zevrigo Wallet.
+zevrigo-wallet-core.workspace = true
+
+# Uji sungguhan modul vps dari PC ke VPS (q199a_uji.sh pencipta).
+[[example]]
+name = "uji-vps"
+path = "examples/uji-vps.rs"
+
+# Uji sungguhan layanan VPS aplikasi (brankas, tahap, ambil alih) dari PC ke VPS (q199b_uji.sh pencipta).
+[[example]]
+name = "uji-layanan"
+path = "examples/uji-layanan.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "warn"
+dbg_macro = "deny"
+float_arithmetic = "deny"
+float_cmp = "deny"
+float_cmp_const = "deny"
+lossy_float_literal = "deny"
+cast_precision_loss = "deny"
+imprecise_flops = "deny"
+suboptimal_flops = "deny"
+
+[workspace]
+resolver = "3"
+
+[workspace.dependencies]
+tauri = { version = "=2.12.3" }
+tauri-build = { version = "=2.7.2" }
+tauri-plugin-opener = { version = "=2.7.3" }
+serde = { version = "1.0.229", default-features = false, features = ["std", "derive"] }
+serde_json = { version = "1.0.154", default-features = false, features = ["std"] }
+# Crate inti di repo `zevrigo` folder sebelah (zevrigo_lab/zevrigo/crates/wallet-core); repo ini sendiri (bukan lagi
+# bersarang di app/src-tauri di dalam zevrigo-regtest) ada satu tingkat lebih tinggi, jadi dua tingkat ke atas.
+zevrigo-wallet-core = { path = "../../zevrigo/crates/wallet-core" }
+russh = { version = "=0.65.4", default-features = false, features = ["ring"] }
+tokio = { version = "=1.54.1", default-features = false, features = ["rt", "net", "io-util", "time", "sync"] }
+getrandom = { version = "0.3.4", default-features = false }
+sha2 = { version = "0.10.9", default-features = false }
+hex = { version = "0.4.3", default-features = false, features = ["alloc"] }
+zeroize = { version = "1.9.1", default-features = false, features = ["alloc"] }

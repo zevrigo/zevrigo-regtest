@@ -1,0 +1,4 @@
+# Quick, 30 Okt 2026; Q214 28 Nov 2026 (pola nama): lokal, di .git/info/exclude. Hasil build cargo di disk Linux (WSL)
+# supaya kompilasi tetap cepat walaupun repo ada di /mnt/c.
+[build]
+target-dir = "/home/ratu/zevrigo-rilis/build/target"

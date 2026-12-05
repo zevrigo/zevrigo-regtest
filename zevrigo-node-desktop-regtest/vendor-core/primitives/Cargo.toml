@@ -1,0 +1,32 @@
+# Disalin mandiri ke dalam repo ini (vendor-core/primitives) dari zevrigo_lab/zevrigo/crates/primitives pada 5 Des 2026, agar repo zevrigo-node-desktop-regtest tidak lagi bergantung pada checkout repo inti terpisah saat build CI. Versi dependensi ditulis EKSPLISIT (bukan .workspace = true), disalin persis dari Cargo.toml workspace zevrigo pada saat penyalinan.
+[package]
+name = "zevrigo-primitives"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99.0"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+thiserror = "2.0.21"
+
+[dev-dependencies]
+proptest = "1.12.0"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "warn"
+dbg_macro = "deny"
+float_arithmetic = "deny"
+float_cmp = "deny"
+float_cmp_const = "deny"
+lossy_float_literal = "deny"
+cast_precision_loss = "deny"
+imprecise_flops = "deny"
+suboptimal_flops = "deny"

@@ -1,0 +1,44 @@
+# Mesin Zevrigo Node (DEC-44, DEC-45; Q196a): node dan penambang sebagai proses anak. Disalin dari
+# zevrigo-regtest/mesin 30 November 2026 (pemisahan UI VPS/desktop jadi repo sendiri, Q225,
+# ../ai_advisory_hub/RENCANA_PISAH_APP_VPS.md; keputusan pencipta: mandiri total). Versi dependensi ditulis EKSPLISIT
+# di sini (bukan lagi `.workspace = true`), disalin persis dari workspace zevrigo-regtest pada saat pemisahan, agar
+# crate ini berdiri sendiri tanpa perlu workspace Cargo bersama dengan repo lain.
+[package]
+name = "zevrigo-node-mesin"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99.0"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Mesin Zevrigo Node: node dan penambang jaringan demo regtest sebagai proses anak (DEC-44, DEC-45)"
+
+[dependencies]
+serde = { version = "1.0.229", default-features = false, features = ["std", "derive"] }
+serde_json = { version = "1.0.154", default-features = false, features = ["std"] }
+# Runtime kecil untuk klien RPC di utas pemantau (pengganti MOD-12 Cli, yang membawa rpassword).
+tokio = { version = "1.54.1", default-features = false, features = ["rt"] }
+# Crate inti dari repo `zevrigo` folder sebelah (zevrigo_lab/zevrigo/crates/...); repo ini (zevrigo-node-desktop)
+# ada di tingkat yang sama dengan `zevrigo-regtest` di zevrigo_lab, jadi dua tingkat ke atas dari sini.
+zevrigo-primitives = { path = "../../zevrigo/crates/primitives" }
+# Tinggi chain node lokal dan gerbang RPC publik (MOD-08, termasuk HTTPS).
+zevrigo-rpc = { path = "../../zevrigo/crates/rpc" }
+# Alamat hadiah bech32m menjadi payload miner (MOD-09); tanpa kunci rahasia.
+zevrigo-wallet-core = { path = "../../zevrigo/crates/wallet-core" }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "warn"
+dbg_macro = "deny"
+float_arithmetic = "deny"
+float_cmp = "deny"
+float_cmp_const = "deny"
+lossy_float_literal = "deny"
+cast_precision_loss = "deny"
+imprecise_flops = "deny"
+suboptimal_flops = "deny"

@@ -1,0 +1,16 @@
+# Hasil build Rust (Cargo.lock sengaja TIDAK diabaikan untuk reproducible build)
+/target/
+
+# Paket npm, hasil build antarmuka, dan berkas buatan tauri (package-lock.json tetap di-commit)
+node_modules/
+dist/
+*.tsbuildinfo
+src-tauri/gen/
+# Cadangan proyek Android lama sebelum identifier disegarkan (jalur mutlak PC pencipta, sama seperti gen/ di atas).
+src-tauri/gen_android_sebelum_*/
+
+# Konfigurasi editor lokal
+.vscode/
+.idea/
+*.swp
+*~

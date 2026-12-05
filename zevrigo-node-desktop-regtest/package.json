@@ -1,0 +1,35 @@
+{
+  "name": "zevrigo-node-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zevrigo Node (RENCANA_T16, DEC-44): antarmuka aplikasi node dan penambang jaringan demo regtest, mode desktop. Dipisahkan dari zevrigo-regtest/app 30 Nov 2026 (Q225). Backend Tauri di src-tauri.",
+  "license": "MIT OR Apache-2.0",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "check": "npm run typecheck && npm run test && vite build",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.12.3",
+    "lucide-react": "1.66.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@tauri-apps/cli": "2.12.2",
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.2.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.3.6",
+    "vitest": "5.0.5"
+  }
+}

@@ -1,0 +1,40 @@
+# Disalin mandiri ke dalam repo ini (vendor-core/wallet-core) dari zevrigo_lab/zevrigo/crates/wallet-core pada 5 Des 2026, agar repo zevrigo-node-desktop-regtest tidak lagi bergantung pada checkout repo inti terpisah saat build CI. Versi dependensi ditulis EKSPLISIT (bukan .workspace = true), disalin persis dari Cargo.toml workspace zevrigo pada saat penyalinan.
+[package]
+name = "zevrigo-wallet-core"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99.0"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+argon2 = { version = "0.5.3", default-features = false, features = ["zeroize"] }
+chacha20poly1305 = { version = "0.10.1", default-features = false, features = ["alloc"] }
+hmac = { version = "0.12.1", default-features = false }
+zevrigo-crypto = { path = "../crypto" }
+zevrigo-primitives = { path = "../primitives" }
+pbkdf2 = { version = "0.12.2", default-features = false, features = ["hmac"] }
+sha2 = { version = "0.10.9", default-features = false }
+thiserror = "2.0.21"
+zeroize = { version = "1.9.1", default-features = false, features = ["alloc"] }
+
+[dev-dependencies]
+proptest = "1.12.0"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "warn"
+dbg_macro = "deny"
+float_arithmetic = "deny"
+float_cmp = "deny"
+float_cmp_const = "deny"
+lossy_float_literal = "deny"
+cast_precision_loss = "deny"
+imprecise_flops = "deny"
+suboptimal_flops = "deny"
