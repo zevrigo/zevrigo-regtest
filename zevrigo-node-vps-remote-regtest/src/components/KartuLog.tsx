@@ -129,7 +129,7 @@ export function KartuLog() {
             variant="ghost"
             size="sm"
             onClick={() =>
-              void bukaTautan('https://github.com/badakbesi/zevrigo-node-vps-remote-regtest/issues')
+              void bukaTautan('https://github.com/zevrigo/zevrigo-node-vps-remote-regtest/issues')
             }
           >
             <span>{t.log.laporkanMasalah}</span>

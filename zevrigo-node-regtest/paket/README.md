@@ -13,7 +13,7 @@ perangkat lunak dan membangun jaringan penguji sebelum testnet.
 | `peserta-demo-zevrigo.sh` / `peserta-demo-zevrigo.cmd` | Skrip awal: node, wallet, lalu menambang satu blok setiap 2 menit |
 
 Di Windows nama programnya berakhiran `.exe`. Unduh paket hanya dari halaman rilis resmi
-https://github.com/badakbesi/zevrigo-regtest/releases atau https://zevrigo.online/unduh/.
+https://github.com/zevrigo/zevrigo-regtest/releases atau https://zevrigo.online/unduh/.
 
 ## 1. Periksa unduhan
 
@@ -97,5 +97,5 @@ juga bisa diminta dari faucet: https://demo-explorer.zevrigo.online/faucet/.
 - **"Node tidak menyala"**: port 28800 atau 28801 dipakai program lain (misalnya node lain). Hentikan node itu dulu.
 - **Node tidak mengejar chain**: periksa internet. Seed resmi dan explorer: https://demo-explorer.zevrigo.online.
 
-Laporan masalah: https://github.com/badakbesi/zevrigo-regtest/issues. Kode sumber: https://github.com/badakbesi/zevrigo dan
-https://github.com/badakbesi/zevrigo-regtest. Lisensi: MIT OR Apache-2.0 (`LICENSE-MIT`, `LICENSE-APACHE`).
+Laporan masalah: https://github.com/zevrigo/zevrigo-regtest/issues. Kode sumber: https://github.com/zevrigo/zevrigo dan
+https://github.com/zevrigo/zevrigo-regtest. Lisensi: MIT OR Apache-2.0 (`LICENSE-MIT`, `LICENSE-APACHE`).

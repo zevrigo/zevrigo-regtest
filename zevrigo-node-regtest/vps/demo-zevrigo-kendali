@@ -30,7 +30,7 @@ KONFIG=/etc/demo-zevrigo
 SUDOERS=/etc/sudoers.d/demo-zevrigo
 SSHD=/etc/ssh/sshd_config.d/00-demo-zevrigo.conf
 TAUTAN=/usr/local/sbin/demo-zevrigo-kendali
-RILIS=https://github.com/badakbesi/zevrigo-regtest/releases/download/demo-zevrigo-vps
+RILIS=https://github.com/zevrigo/zevrigo-regtest/releases/download/demo-zevrigo-vps
 PAKET=demo-zevrigo-vps-linux-x86_64.tar.gz
 PORT_PENGENDALI=28808
 

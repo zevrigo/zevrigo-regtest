@@ -88,5 +88,5 @@ yang dijalankan sebagai tiga proses di belakang Cloudflare Tunnel, masing-masing
 - [TSK-M53](../tasks/TSK-M53-gerbang-rpc.md) — 🟢 inisialisasi dan mode `rpc`
 - [TSK-M62](../tasks/TSK-M62-alat-upacara-genesis.md) — 🟢 alat `upacara`
 - [TSK-M54](../tasks/TSK-M54-faucet.md) — 🟡 bagian A: mode `faucet`; bagian B: compose, halaman explorer, anti-bot
-- [TSK-M64](https://github.com/badakbesi/zevrigo-blog/blob/main/docs/tasks/TSK-M64-blog.md) — 🟢 mode `web` untuk blog
-- [TSK-M55](https://github.com/badakbesi/zevrigo/blob/main/docs/tasks/README.md) — ⚪ mode `daftar`
+- [TSK-M64](https://github.com/zevrigo/zevrigo-blog/blob/main/docs/tasks/TSK-M64-blog.md) — 🟢 mode `web` untuk blog
+- [TSK-M55](https://github.com/zevrigo/zevrigo/blob/main/docs/tasks/README.md) — ⚪ mode `daftar`

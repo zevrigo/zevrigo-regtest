@@ -4,7 +4,7 @@ dengan hadiah ke alamat Zevrigo Wallet yang Anda tempel. Aplikasi tidak membuat 
 demo tidak bernilai.
 
 Dibangun GitHub Actions dari tag `{{TAG}}` (commit `{{COMMIT}}` repo zevrigo-node-desktop) dan repo inti
-`badakbesi/zevrigo` commit `{{INTI}}` (node dan miner, sama dengan paket peserta `peserta-demo-zevrigo`), dengan `--locked`.
+`zevrigo/zevrigo` commit `{{INTI}}` (node dan miner, sama dengan paket peserta `peserta-demo-zevrigo`), dengan `--locked`.
 
 | Berkas | Sistem | SHA-256 |
 |---|---|---|

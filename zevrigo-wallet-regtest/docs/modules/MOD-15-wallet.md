@@ -104,7 +104,7 @@ tidak tersambung lagi sejak 28 November 2026. `ZEVRIGO_CORE_REF` rilis Windows =
 
 ## Task terkait
 - [TSK-M42](../tasks/TSK-M42-wallet-desktop.md) — 🟢 aplikasi wallet desktop
-- [TSK-F07](https://github.com/badakbesi/zevrigo/blob/main/docs/tasks/README.md) — 🟢 wallet desktop v0.1 (installer Windows, uji dengan node regtest 8 November 2026)
+- [TSK-F07](https://github.com/zevrigo/zevrigo/blob/main/docs/tasks/README.md) — 🟢 wallet desktop v0.1 (installer Windows, uji dengan node regtest 8 November 2026)
 - [TSK-M61](../tasks/TSK-M61-wallet-demo.md) — 🟢 versi demo 0.2.0 dan workflow rilis
 - [TSK-M58](../tasks/TSK-M58-apk-wallet.md) — 🟡 APK Wallet Android (bagian 1 kode, bagian 2 APK)
-- [TSK-F08](https://github.com/badakbesi/zevrigo/blob/main/docs/tasks/README.md)
+- [TSK-F08](https://github.com/zevrigo/zevrigo/blob/main/docs/tasks/README.md)

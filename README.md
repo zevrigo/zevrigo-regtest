@@ -1,55 +1,34 @@
-# zevrigo-regtest (repo pembungkus)
+# zevrigo-regtest (repo tunggal)
 
-Repo ini adalah **repo induk** yang membungkus enam repo proyek Zevrigo Coin (ZVRG) terkait jaringan regtest
-sebagai **git submodule**, agar keenamnya bisa diklon dan ditarik bersama sebagai satu kesatuan, sambil tiap
-repo tetap punya riwayat commit dan remote GitHub sendiri (keputusan pencipta, 5 Des 2026).
+Repo ini adalah **repo tunggal** yang berisi enam komponen proyek Zevrigo Coin (ZVRG) terkait jaringan regtest
+sebagai folder biasa di dalamnya, sehingga seluruh ekosistem regtest berada dalam satu riwayat commit dan satu
+remote GitHub (keputusan pencipta, 5 Des 2026).
 
-File ini bukan isi salah satu dari enam repo di bawah — ia hanya mendaftarkan dan menjelaskan hubungan antar
-repo tersebut.
+## Folder yang dibungkus
 
-## Submodule yang dibungkus
+| Folder | Isi |
+|---|---|
+| `zevrigo/` | Salinan kerja crate inti (node, miner, CLI, aturan konsensus) khusus ekosistem regtest — **bukan** repo inti resmi (lihat `zevrigo/SUMBER_RESMI.md`) |
+| `zevrigo-node-regtest/` | Layanan dan paket Docker jaringan demo regtest |
+| `zevrigo-explorer-regtest/` | Block explorer untuk jaringan regtest |
+| `zevrigo-wallet-regtest/` | Wallet desktop (Windows, Linux) dan Android untuk jaringan regtest |
+| `zevrigo-node-desktop-regtest/` | Aplikasi desktop node + penambang untuk jaringan regtest |
+| `zevrigo-node-vps-remote-regtest/` | Aplikasi Android untuk mengendalikan node regtest di VPS lewat SSH |
 
-| Folder | Repo GitHub | Isi |
-|---|---|---|
-| `zevrigo/` | [badakbesi/regtest](https://github.com/badakbesi/regtest) | Salinan kerja crate inti (node, miner, CLI, aturan konsensus) khusus riset regtest — **bukan** repo inti resmi (lihat `zevrigo/SUMBER_RESMI.md`) |
-| `zevrigo-node-regtest/` | [badakbesi/zevrigo-regtest](https://github.com/badakbesi/zevrigo-regtest) | Layanan dan paket Docker jaringan demo regtest |
-| `zevrigo-explorer-regtest/` | [badakbesi/zevrigo-explorer-regtest](https://github.com/badakbesi/zevrigo-explorer-regtest) | Block explorer untuk jaringan regtest |
-| `zevrigo-wallet-regtest/` | [badakbesi/zevrigo-wallet-regtest](https://github.com/badakbesi/zevrigo-wallet-regtest) | Wallet desktop (Windows, Linux) dan Android untuk jaringan regtest |
-| `zevrigo-node-desktop-regtest/` | [badakbesi/zevrigo-node-desktop-regtest](https://github.com/badakbesi/zevrigo-node-desktop-regtest) | Aplikasi desktop node + penambang untuk jaringan regtest |
-| `zevrigo-node-vps-remote-regtest/` | [badakbesi/zevrigo-node-vps-remote-regtest](https://github.com/badakbesi/zevrigo-node-vps-remote-regtest) | Aplikasi Android untuk mengendalikan node regtest di VPS lewat SSH |
-
-## Mengklon repo ini beserta seluruh submodule
+## Mengklon repo ini
 
 ```bash
-git clone --recurse-submodules https://github.com/zevrigo/zevrigo-regtest.git
+git clone https://github.com/zevrigo/zevrigo-regtest.git
 ```
 
-Atau jika sudah diklon tanpa `--recurse-submodules`:
-
-```bash
-git submodule update --init --recursive
-```
-
-## Memperbarui submodule
-
-Repo ini mengunci commit masing-masing submodule agar versi komponen yang diuji tetap sama. Jangan memperbarui satu
-submodule secara terpisah untuk deployment; setelah perubahan kode, uji komponen yang terdampak lalu commit pointer
-submodule baru di repo pembungkus ini.
-
-```bash
-git submodule update --init --recursive
-git submodule status --recursive
-```
-
-Setiap submodule tetap berjalan sebagai repo git normal di dalam folder masing-masing — `git log`, `git branch`,
-`git push`, dsb. dijalankan di dalam folder submodule itu sendiri, bukan dari repo pembungkus ini.
+Tidak perlu `--recurse-submodules` atau `git submodule update` — seluruh folder di atas sudah ikut dalam clone biasa.
 
 ## Catatan penting
 
-- Repo pembungkus ini **tidak menggantikan** riwayat atau remote dari keenam repo di dalamnya — ia hanya mencatat
-  commit mana dari masing-masing yang sedang dipakai bersama.
-- `zevrigo/` adalah salinan kerja regtest, bukan repo inti resmi. Keenam remote submodule saat ini masih berada di akun
-  `badakbesi`; repo pembungkus ini berada di akun `zevrigo`.
+- Seluruh enam folder di atas adalah bagian dari repo tunggal ini — tidak punya riwayat commit atau remote
+  GitHub sendiri-sendiri. Perubahan di folder mana pun langsung jadi bagian dari riwayat commit repo ini.
+- `zevrigo/` adalah salinan kerja regtest, bukan repo inti resmi. Repo ini sepenuhnya berada di akun GitHub
+  `zevrigo`, terpisah dari repo inti resmi di luar ekosistem regtest.
 - Status jaringan yang dibungkus saat ini hanya **regtest**. Testnet belum dapat dijalankan oleh kode node saat ini.
 - Compose memisahkan volume data peserta dan operator regtest. Jangan gunakan volume node regtest untuk jaringan lain;
   setiap jaringan harus memiliki konfigurasi dan volume data sendiri.

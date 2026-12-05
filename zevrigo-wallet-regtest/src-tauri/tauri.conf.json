@@ -30,7 +30,7 @@
     "publisher": "Zevrigo",
     "license": "MIT OR Apache-2.0",
     "licenseFile": "PRIVASI-DAN-LISENSI.txt",
-    "homepage": "https://github.com/badakbesi/zevrigo-wallet-regtest",
+    "homepage": "https://github.com/zevrigo/zevrigo-wallet-regtest",
     "copyright": "Pembuat Zevrigo, MIT OR Apache-2.0",
     "shortDescription": "Wallet desktop Zevrigo Coin (ZVRG), jaringan regtest",
     "icon": [

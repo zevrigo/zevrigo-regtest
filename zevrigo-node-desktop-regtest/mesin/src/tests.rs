@@ -87,7 +87,7 @@ fn only_official_links_open() {
         "https://zevrigo.online/unduh/",
         "https://zevrigo-regtest-explorer.zevrigo.online",
         "https://zevrigo-regtest-explorer.zevrigo.online/block/?id=2001",
-        "https://github.com/badakbesi/zevrigo-node-desktop-regtest/issues",
+        "https://github.com/zevrigo/zevrigo-node-desktop-regtest/issues",
     ] {
         assert!(tautan_resmi(url), "{url}");
     }
@@ -95,7 +95,7 @@ fn only_official_links_open() {
         "http://zevrigo.online/",
         "https://zevrigo.online.contoh.test/",
         "https://zevrigo-regtest-explorer.zevrigo.online.contoh.test/",
-        "https://github.com/badakbesi/zevrigo-node-desktop-regtest/issues/../../lain",
+        "https://github.com/zevrigo/zevrigo-node-desktop-regtest/issues/../../lain",
         "file:///etc/passwd",
         "",
     ] {

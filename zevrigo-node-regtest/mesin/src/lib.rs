@@ -319,7 +319,7 @@ pub fn tautan_resmi(url: &str) -> bool {
         || url.starts_with("https://zevrigo.online/artikel/")
         || url == "https://demo-explorer.zevrigo.online"
         || url.starts_with("https://demo-explorer.zevrigo.online/")
-        || url == "https://github.com/badakbesi/zevrigo-regtest/issues"
+        || url == "https://github.com/zevrigo/zevrigo-regtest/issues"
 }
 
 /// Status node dari pengamatan (lihat [`Mesin::keadaan_node`]). `sinkron` hanya bila tinggi jaringan sudah diketahui dan

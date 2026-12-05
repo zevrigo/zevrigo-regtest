@@ -20,7 +20,7 @@ fn tautan_resmi(url: &str) -> bool {
         || url.starts_with("https://zevrigo.online/artikel/")
         || url == "https://zevrigo-regtest-explorer.zevrigo.online"
         || url.starts_with("https://zevrigo-regtest-explorer.zevrigo.online/")
-        || url == "https://github.com/badakbesi/zevrigo-node-vps-remote-regtest/issues"
+        || url == "https://github.com/zevrigo/zevrigo-node-vps-remote-regtest/issues"
 }
 
 /// Galat untuk antarmuka: kode singkat (`Galat::kode`) dan pesan.

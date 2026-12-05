@@ -16,7 +16,7 @@ use super::sesi::{Galat, Keluaran, Masuk, Sesi};
 
 /// Rilis resmi paket VPS (tag tetap `demo-zevrigo-vps`, DEC-46).
 pub const RILIS: &str =
-    "https://github.com/badakbesi/zevrigo-regtest/releases/download/demo-zevrigo-vps";
+    "https://github.com/zevrigo/zevrigo-regtest/releases/download/demo-zevrigo-vps";
 /// Nama berkas paket VPS di rilis.
 pub const PAKET: &str = "demo-zevrigo-vps-linux-x86_64.tar.gz";
 /// SHA-256 paket VPS yang dikenal aplikasi ini (tertanam di aplikasi, pencipta 25 November 2026): rilis `demo-zevrigo-vps`

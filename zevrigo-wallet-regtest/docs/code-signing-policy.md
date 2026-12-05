@@ -21,9 +21,9 @@ Setelah permohonan disetujui, halaman ini dan halaman rilis memuat kalimat: Free
 ## Peran
 | Peran | Anggota |
 |---|---|
-| Penulis (committers) | [badakbesi](https://github.com/badakbesi) |
-| Peninjau (reviewers) | [badakbesi](https://github.com/badakbesi) |
-| Penyetuju rilis (approvers) | [badakbesi](https://github.com/badakbesi) |
+| Penulis (committers) | [zevrigo](https://github.com/zevrigo) |
+| Peninjau (reviewers) | [zevrigo](https://github.com/zevrigo) |
+| Penyetuju rilis (approvers) | [zevrigo](https://github.com/zevrigo) |
 
 Perubahan dari orang di luar tim (pull request) ditinjau anggota tim sebelum digabung. Anggota tim wajib memakai
 autentikasi dua langkah di GitHub dan SignPath.

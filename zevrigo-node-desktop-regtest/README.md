@@ -34,5 +34,5 @@ lokal.
   ulang oleh pencipta.
 - **BELUM dipasang**: sidecar binaries (`src-tauri/binaries/zevrigo-node`, `zevrigo-miner`) — perlu dibangun dari
   repo inti dan ditaruh manual, atau skrip/workflow CI diadaptasi dari pola `zevrigo-wallet`.
-- **SUDAH di-push**: repo GitHub `badakbesi/zevrigo-node-desktop-regtest` sudah ada dan `main` lokal sama dengan
+- **SUDAH di-push**: repo GitHub `zevrigo/zevrigo-node-desktop-regtest` sudah ada dan `main` lokal sama dengan
   `origin/main` (dua commit: struktur awal + workflow rilis desktop).

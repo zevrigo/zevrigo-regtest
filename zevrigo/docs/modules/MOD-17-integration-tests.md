@@ -26,4 +26,4 @@ Menjalankan pengujian integrasi lintas crate inti serta memverifikasi kecocokan 
 - [TSK-F02](../tasks/TSK-F02-menambang-regtest.md) — 🟢 selesai
 - [TSK-F03](../tasks/TSK-F03-kirim-terima-cli.md) — 🟢 selesai
 - [TSK-F04](../tasks/TSK-F04-multi-node.md) — 🟢 selesai
-- [TSK-F05](https://github.com/badakbesi/zevrigo-explorer/blob/main/docs/tasks/TSK-F05-explorer-minimal.md) — 🟢 selesai (uji di repo `zevrigo-explorer` sejak 18 November 2026)
+- [TSK-F05](https://github.com/zevrigo/zevrigo-explorer/blob/main/docs/tasks/TSK-F05-explorer-minimal.md) — 🟢 selesai (uji di repo `zevrigo-explorer` sejak 18 November 2026)

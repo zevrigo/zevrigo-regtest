@@ -3,7 +3,7 @@
 > **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** folder ini adalah SALINAN kerja lokal untuk riset/kerja regtest
 > (lihat `AGENDA_DISKUSI.md` A16.1), bukan "repo inti" 5-repo yang dijelaskan di bawah. Repo inti asli tetap di
 > `zevrigo_lab/zevrigo` (netral, dipakai bersama semua repo lain). Remote git salinan ini adalah
-> `https://github.com/badakbesi/regtest.git` — BUKAN `github.com/badakbesi/zevrigo`. Bagian "Struktur repo dan peta
+> `https://github.com/zevrigo/regtest.git` — BUKAN `github.com/zevrigo/zevrigo`. Bagian "Struktur repo dan peta
 > modul" serta rujukan DEC-08 di bawah menjelaskan struktur proyek ASLI (dipertahankan sebagai rujukan), bukan struktur
 > salinan ini.
 
@@ -221,7 +221,7 @@ Berlaku untuk SEMUA kode milik proyek ini: setiap crate di `crates/`, setiap apl
   Jika identitas belum diset, BERHENTI dan minta pengguna mengaturnya.
 
 Alasan: akun, remote, dan identitas commit adalah keputusan pengguna, bukan agent.
-Identitas repo dan commit sudah diputuskan pengguna (DEC-08): akun GitHub `badakbesi` (`github.com/badakbesi/<repo>`, diatur
+Identitas repo dan commit sudah diputuskan pengguna (DEC-08): akun GitHub `zevrigo` (`github.com/zevrigo/<repo>`, diatur
 pengguna sendiri di `git config`). Kelima repo dipublikasikan bersih tanpa riwayat sebelum 18 November 2026.
 Jangan menggantinya, dan jangan menambah akun atau remote lain.
 

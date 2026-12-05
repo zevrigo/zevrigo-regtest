@@ -32,7 +32,7 @@
     "publisher": "Zevrigo",
     "license": "MIT OR Apache-2.0",
     "licenseFile": "PRIVASI-DAN-LISENSI.txt",
-    "homepage": "https://github.com/badakbesi/zevrigo-node-vps-remote-regtest",
+    "homepage": "https://github.com/zevrigo/zevrigo-node-vps-remote-regtest",
     "copyright": "Pembuat Zevrigo, MIT OR Apache-2.0",
     "shortDescription": "Zevrigo Node: kendali jarak jauh node dan penambang di VPS",
     "icon": [

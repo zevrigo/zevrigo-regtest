@@ -84,7 +84,7 @@ Maven lokal komponen Kotlin rustls-platform-verifier, wrapper Gradle lokal) dan 
 di luar repo: `C:\zevrigo_lab\arsip\zevrigo-wallet-android-gen.tar.gz`. APK rilis (satu APK untuk HP 64-bit `arm64-v8a`
 dan 32-bit `armeabi-v7a`, Android 7.0 ke atas) dibangun tanpa tanda tangan
 (`npx tauri android build --apk --target aarch64 armv7`), lalu ditandatangani pencipta dengan kunci rilis di luar repo (sidik
-sertifikat di [SUMBER_RESMI.md](https://github.com/badakbesi/zevrigo/blob/main/SUMBER_RESMI.md)).
+sertifikat di [SUMBER_RESMI.md](https://github.com/zevrigo/zevrigo/blob/main/SUMBER_RESMI.md)).
 
 ## Ikon
 

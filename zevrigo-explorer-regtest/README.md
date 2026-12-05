@@ -24,7 +24,7 @@ Spesifikasi: [docs/reference/spesifikasi-explorer-v0.1.md](docs/reference/spesif
 [docs/modules/MOD-14-explorer.md](docs/modules/MOD-14-explorer.md).
 
 Favicon dan ikon situs (`web/app/favicon.ico`, `icon.png`, `apple-icon.png`) adalah salinan logo resmi dari `merek/` repo
-inti ([SUMBER_RESMI.md](https://github.com/badakbesi/zevrigo/blob/main/SUMBER_RESMI.md), DEC-40); jangan diganti di repo ini.
+inti ([SUMBER_RESMI.md](https://github.com/zevrigo/zevrigo/blob/main/SUMBER_RESMI.md), DEC-40); jangan diganti di repo ini.
 
 ## Aplikasi Zevrigo Explorer (Windows dan Android)
 

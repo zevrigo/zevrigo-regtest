@@ -19,7 +19,7 @@ berlaku di sini.** Bila aturan di file ini dan di repo inti bertentangan, ikuti 
 ## Git
 - Conventional Commits. Jangan `git push`, jangan force, jangan mengubah riwayat, remote, identitas, atau `git config`.
   Push dilakukan pencipta (DEC-32). Jangan memakai GitHub CLI atau akun online tanpa izin tertulis.
-- Repo git sejak 18 November 2026 (mulai bersih, DEC-08), remote `badakbesi/zevrigo-wallet`. Tag dan rilis wallet hanya di
+- Repo git sejak 18 November 2026 (mulai bersih, DEC-08), remote `zevrigo/zevrigo-wallet`. Tag dan rilis wallet hanya di
   repo ini dan dibuat pencipta (AGENDA P15).
 
 ## Perintah

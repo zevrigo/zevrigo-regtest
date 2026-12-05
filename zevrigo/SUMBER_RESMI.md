@@ -1,12 +1,12 @@
 # Sumber resmi Zevrigo (ZVRG)
 
 > **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini menjelaskan sumber resmi proyek PUBLIK Zevrigo
-> (zevrigo.online, 5 repo di akun GitHub `badakbesi`). Folder ini adalah salinan kerja lokal untuk riset regtest saja
+> (zevrigo.online, 5 repo di akun GitHub `zevrigo`). Folder ini adalah salinan kerja lokal untuk riset regtest saja
 > (lihat `AGENDA_DISKUSI.md` A16.1) — BUKAN salah satu dari kelima repo resmi di bawah, dan isinya tidak dipublikasikan.
 > Isi dokumen ini dipertahankan sebagai rujukan, bukan status salinan ini sendiri.
 
 > Ditetapkan pencipta 18 November 2026 (DEC-40). Dokumen ini adalah rujukan untuk mengenali Zevrigo yang asli: jaringan, repo,
-> rilis, domain, dan logo resmi. Hanya pencipta yang mengubahnya, lewat repo inti `badakbesi/zevrigo`. Domain resmi
+> rilis, domain, dan logo resmi. Hanya pencipta yang mengubahnya, lewat repo inti `zevrigo/zevrigo`. Domain resmi
 > `zevrigo.online` sejak 22 November 2026 (DEC-42).
 
 Zevrigo terdiri dari **pusat publik tunggal** dan **bagian desentral**:
@@ -20,15 +20,15 @@ istimewa di protokol untuk pihak mana pun, termasuk pencipta ([AGENTS.md](AGENTS
 
 ## Repo resmi
 
-Hanya lima repo ini, di akun GitHub `badakbesi`:
+Hanya lima repo ini, di akun GitHub `zevrigo`:
 
 | Repo | Isi |
 |---|---|
-| [badakbesi/zevrigo](https://github.com/badakbesi/zevrigo) | Repo inti: aturan konsensus, node, miner, CLI, dokumen protokol, dan dokumen ini |
-| [badakbesi/zevrigo-wallet](https://github.com/badakbesi/zevrigo-wallet) | Wallet desktop Windows, Linux, dan Android; satu-satunya tempat rilis wallet |
-| [badakbesi/zevrigo-explorer](https://github.com/badakbesi/zevrigo-explorer) | Block explorer |
-| [badakbesi/zevrigo-regtest](https://github.com/badakbesi/zevrigo-regtest) | Layanan dan paket Docker jaringan demo; rilis paket peserta (node, penambang, CLI) |
-| [badakbesi/zevrigo-blog](https://github.com/badakbesi/zevrigo-blog) | Blog resmi |
+| [zevrigo/zevrigo](https://github.com/zevrigo/zevrigo) | Repo inti: aturan konsensus, node, miner, CLI, dokumen protokol, dan dokumen ini |
+| [zevrigo/zevrigo-wallet](https://github.com/zevrigo/zevrigo-wallet) | Wallet desktop Windows, Linux, dan Android; satu-satunya tempat rilis wallet |
+| [zevrigo/zevrigo-explorer](https://github.com/zevrigo/zevrigo-explorer) | Block explorer |
+| [zevrigo/zevrigo-regtest](https://github.com/zevrigo/zevrigo-regtest) | Layanan dan paket Docker jaringan demo; rilis paket peserta (node, penambang, CLI) |
+| [zevrigo/zevrigo-blog](https://github.com/zevrigo/zevrigo-blog) | Blog resmi |
 
 Riwayat pengembangan sebelum kelima repo dipublikasikan bersih (18 November 2026) tidak dipublikasikan. Kode commit yang
 disebut dokumen sebelum tanggal itu merujuk riwayat tersebut.
@@ -55,7 +55,7 @@ node (DEC-43): `zevrigo-node --regtest --datadir <folder> --seed-resmi` menyambu
 | Gerbang RPC demo untuk wallet | https://zevrigo-regtest-gerbang-rpc.zevrigo.online |
 | Faucet demo | https://zevrigo-regtest-faucet.zevrigo.online |
 
-Alamat Zevrigo hanya di domain `zevrigo.online` (dan repo serta rilis di akun GitHub `badakbesi`). Alamat di domain lain
+Alamat Zevrigo hanya di domain `zevrigo.online` (dan repo serta rilis di akun GitHub `zevrigo`). Alamat di domain lain
 bukan bagian Zevrigo. Wallet 0.3.1 dan aplikasi Explorer 0.1.0 tidak tersambung lagi sejak 28 November 2026; pakai versi
 terbaru dari halaman unduh blog resmi.
 
@@ -70,7 +70,7 @@ atau saat chain ditulis ulang. Jangan menerima koin demo sebagai pembayaran apa 
 
 ## Rilis
 
-- **Wallet:** hanya di [badakbesi/zevrigo-wallet/releases](https://github.com/badakbesi/zevrigo-wallet/releases), tag
+- **Wallet:** hanya di [zevrigo/zevrigo-wallet/releases](https://github.com/zevrigo/zevrigo-wallet/releases), tag
   `wallet-v<versi>`, dengan `SHA256SUMS.txt`. Bandingkan SHA-256 berkas yang diunduh dengan daftar itu dan dengan halaman unduh
   blog resmi.
 - **APK Android** ditandatangani sertifikat dengan sidik SHA-256:
@@ -81,7 +81,7 @@ atau saat chain ditulis ulang. Jangan menerima koin demo sebagai pembayaran apa 
 - **Installer Windows** dan **AppImage Linux** belum bertanda tangan kode; Windows bisa menampilkan peringatan SmartScreen.
   Jalankan hanya bila SHA-256 cocok.
 - **Node, miner, CLI (paket peserta jaringan demo):** hanya di
-  [badakbesi/zevrigo-regtest/releases](https://github.com/badakbesi/zevrigo-regtest/releases), tag `peserta-demo-zevrigo` (terbit 24 November 2026, diperbarui 28 November 2026: zevrigo-regtest commit `a981f39`, repo inti commit `661781a`
+  [zevrigo/zevrigo-regtest/releases](https://github.com/zevrigo/zevrigo-regtest/releases), tag `peserta-demo-zevrigo` (terbit 24 November 2026, diperbarui 28 November 2026: zevrigo-regtest commit `a981f39`, repo inti commit `661781a`
   seed regtest baru), dengan `SHA256SUMS.txt`:
 
   | Berkas | SHA-256 |
@@ -91,7 +91,7 @@ atau saat chain ditulis ulang. Jangan menerima koin demo sebagai pembayaran apa 
 
   Belum bertanda tangan kode. Bisa juga dibangun sendiri dari repo inti (`cargo build --release --locked`).
 - **Aplikasi Zevrigo Node (node dan penambang dengan antarmuka, DEC-44):** hanya di
-  [badakbesi/zevrigo-regtest/releases](https://github.com/badakbesi/zevrigo-regtest/releases), tag `zevrigo-regtest-gui` (versi 0.1.0,
+  [zevrigo/zevrigo-regtest/releases](https://github.com/zevrigo/zevrigo-regtest/releases), tag `zevrigo-regtest-gui` (versi 0.1.0,
   terbit 24 November 2026, diperbarui 30 November 2026: zevrigo-regtest commit `a47bbba` (dua bahasa id/en, Q217),
   dengan `SHA256SUMS.txt`:
 
@@ -102,7 +102,7 @@ atau saat chain ditulis ulang. Jangan menerima koin demo sebagai pembayaran apa 
 
   Belum bertanda tangan kode. Aplikasi tidak membuat dan tidak menyimpan kunci rahasia; hadiah tambang ke alamat Zevrigo Wallet.
 - **Aplikasi Zevrigo Node untuk Android (mode VPS, DEC-46):** hanya di
-  [badakbesi/zevrigo-regtest/releases](https://github.com/badakbesi/zevrigo-regtest/releases), tag `demo-zevrigo-node-android` (versi
+  [zevrigo/zevrigo-regtest/releases](https://github.com/zevrigo/zevrigo-regtest/releases), tag `demo-zevrigo-node-android` (versi
   0.1.0, pre-release, diperbarui 30 November 2026 dari zevrigo-regtest commit `f5a7949`, antarmuka dua bahasa id/en):
 
   | Berkas | SHA-256 |
@@ -111,7 +111,7 @@ atau saat chain ditulis ulang. Jangan menerima koin demo sebagai pembayaran apa 
 
   Ditandatangani sertifikat APK resmi di atas. Aplikasi memasang dan mengendalikan node di VPS milik pengguna lewat SSH, dari
   paket VPS resmi berikut; SHA-256 paket tertanam di aplikasi. Kunci SSH VPS disimpan di HP, terenkripsi kata sandi aplikasi.
-- **Paket VPS Zevrigo Node:** hanya di [badakbesi/zevrigo-regtest/releases](https://github.com/badakbesi/zevrigo-regtest/releases), tag
+- **Paket VPS Zevrigo Node:** hanya di [zevrigo/zevrigo-regtest/releases](https://github.com/zevrigo/zevrigo-regtest/releases), tag
   `demo-zevrigo-vps` (pre-release, diperbarui 28 November 2026: zevrigo-regtest commit `a981f39` dan repo inti commit `661781a`, seed
   regtest baru), dengan `SHA256SUMS.txt`:
 
@@ -146,4 +146,4 @@ Kode Zevrigo berlisensi MIT OR Apache-2.0 dan boleh disalin. Lisensi itu tidak m
 ## Melaporkan tiruan
 
 Laporkan repo, situs, aplikasi, atau jaringan yang mengaku Zevrigo tetapi tidak tercantum di sini lewat Issues di
-[badakbesi/zevrigo](https://github.com/badakbesi/zevrigo/issues).
+[zevrigo/zevrigo](https://github.com/zevrigo/zevrigo/issues).

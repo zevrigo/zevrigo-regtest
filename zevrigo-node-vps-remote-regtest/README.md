@@ -26,7 +26,7 @@ Pasangannya: `zevrigo-node-desktop` (repo sendiri) — mode node + penambang LOK
 
 ## Keadaan (30 November 2026)
 - Struktur kode ditulis Quick, TERVERIFIKASI build (`npm run check` + `cargo check` lolos, Q226), di-push ke
-  GitHub `badakbesi/zevrigo-node-vps-remote` (commit awal, riwayat bersih, pola DEC-08).
+  GitHub `zevrigo/zevrigo-node-vps-remote` (commit awal, riwayat bersih, pola DEC-08).
 
 ## Rilis (konvensi baru, 30 Nov 2026 — Q225/Q226, belum ada rilis sungguhan dengan konvensi ini)
 Rilis Android aplikasi ini **TIDAK punya pipeline CI** (sama seperti sebelumnya di `zevrigo-regtest/app`): dibangun

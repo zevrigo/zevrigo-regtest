@@ -4,7 +4,7 @@
 # untuk seluruh layanan (node + penambang; penambang regtest ringan); ubah dengan demo-zevrigo-kendali batas-cpu.
 [Unit]
 Description=Zevrigo Node jaringan demo (pengendali, node, penambang)
-Documentation=https://github.com/badakbesi/zevrigo-regtest
+Documentation=https://github.com/zevrigo/zevrigo-regtest
 After=network-online.target
 Wants=network-online.target
 

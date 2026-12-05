@@ -1,5 +1,5 @@
 Wallet desktop Zevrigo {{VERSI}} untuk Windows (x64), dibangun GitHub Actions dari tag `{{TAG}}` (commit `{{COMMIT}}`)
-dengan Cargo.lock dan package-lock.json tetap, dan crate inti dari repo `badakbesi/zevrigo` commit `{{INTI}}`.
+dengan Cargo.lock dan package-lock.json tetap, dan crate inti dari repo `zevrigo/zevrigo` commit `{{INTI}}`.
 
 **Jaringan demo regtest untuk belajar.** Koin demo tidak bernilai, tidak bisa dijual, dan bisa hilang saat jaringan
 di-reset. Ini bukan penawaran investasi.
@@ -12,7 +12,7 @@ Periksa unduhan di PowerShell: `Get-FileHash .\{{BERKAS}} -Algorithm SHA256`. Ha
 dengan `SHA256SUMS.txt`.
 
 - **Belum ditandatangani.** Windows SmartScreen menampilkan peringatan ("Windows protected your PC"); pilih "More info"
-  lalu "Run anyway" hanya jika SHA-256 cocok. Lihat [Code signing policy](https://github.com/badakbesi/zevrigo-wallet/blob/main/docs/code-signing-policy.md).
+  lalu "Run anyway" hanya jika SHA-256 cocok. Lihat [Code signing policy](https://github.com/zevrigo/zevrigo-wallet/blob/main/docs/code-signing-policy.md).
 - **Privasi:** untuk regtest, wallet memakai gerbang demo publik `https://demo-gerbang-rpc.zevrigo.online`, yang bisa melihat
   alamat yang dicek wallet. Frasa, password, dan kunci rahasia tidak pernah dikirim. Ganti dengan node sendiri di
   Pengaturan. Teks lengkap tampil saat instalasi.
