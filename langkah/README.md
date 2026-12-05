@@ -5,7 +5,7 @@ Folder ini adalah susunan kerja langkah (step) **khusus untuk ekosistem `zevrigo
 
 Alasan pemisahan: sesuai `EKOSISTEM_MANDIRI.md` (keputusan pencipta 5 Des 2026), ekosistem regtest ini harus
 mandiri dan tidak bercampur dengan hal di luar foldernya — termasuk catatan kerja. Langkah yang murni menyentuh
-isi ekosistem ini (keenam repo submodule: `zevrigo`, `zevrigo-regtest`, `zevrigo-explorer-regtest`,
+isi ekosistem ini (keenam repo submodule: `zevrigo`, `zevrigo-node-regtest`, `zevrigo-explorer-regtest`,
 `zevrigo-wallet-regtest`, `zevrigo-node-desktop-regtest`, `zevrigo-node-vps-remote-regtest`) dicatat di sini,
 bukan di `ai_advisory_hub/`.
 

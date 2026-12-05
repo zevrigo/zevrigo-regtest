@@ -12,7 +12,7 @@ repo tersebut.
 | Folder | Repo GitHub | Isi |
 |---|---|---|
 | `zevrigo/` | [badakbesi/regtest](https://github.com/badakbesi/regtest) | Salinan kerja crate inti (node, miner, CLI, aturan konsensus) khusus riset regtest — **bukan** repo inti resmi (lihat `zevrigo/SUMBER_RESMI.md`) |
-| `zevrigo-regtest/` | [badakbesi/zevrigo-regtest](https://github.com/badakbesi/zevrigo-regtest) | Layanan dan paket Docker jaringan demo regtest |
+| `zevrigo-node-regtest/` | [badakbesi/zevrigo-regtest](https://github.com/badakbesi/zevrigo-regtest) | Layanan dan paket Docker jaringan demo regtest |
 | `zevrigo-explorer-regtest/` | [badakbesi/zevrigo-explorer-regtest](https://github.com/badakbesi/zevrigo-explorer-regtest) | Block explorer untuk jaringan regtest |
 | `zevrigo-wallet-regtest/` | [badakbesi/zevrigo-wallet-regtest](https://github.com/badakbesi/zevrigo-wallet-regtest) | Wallet desktop (Windows, Linux) dan Android untuk jaringan regtest |
 | `zevrigo-node-desktop-regtest/` | [badakbesi/zevrigo-node-desktop-regtest](https://github.com/badakbesi/zevrigo-node-desktop-regtest) | Aplikasi desktop node + penambang untuk jaringan regtest |
